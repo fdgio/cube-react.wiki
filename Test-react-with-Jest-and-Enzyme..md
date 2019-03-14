@@ -1,4 +1,4 @@
-## Jest and Enzyme
+## Jest and Enzyme（Updating）
 Jest is a Testing framework, It provides the full-featured tools to test react UI component. In jest docs, it uses `react-test-renderer` to render react in the node environment. Also, we can use `Enzyme` from Airbnb to render react component. 
 
 ### Enzyme
