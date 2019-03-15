@@ -1,9 +1,12 @@
 ## Jest and Enzyme（Updating）
+
 Jest is a Testing framework, It provides the full-featured tools to test react UI component. In jest docs, it uses `react-test-renderer` to render react in the node environment. Also, we can use `Enzyme` from Airbnb to render react component. 
 
 ### Enzyme
 Enzyme provides three main root level API `shallow`, `mount`, `render`
 
+### Snapshot Testing
+How it works? in `xxx.test.jsx` under `__test__` folder , we will wirte our test code to simulate real world code. Then we run `jest`, the first run will generate the snapshot file for your test file, the first generated shanpshot file can be checked into source control, So if your team code review had passed, it will be a reference for your next run, otherwise the source code shuold be revise to satisfy code review. The next run will generate a new snapshot file, and jest will compare it with the older version snapshot file, if they matched, the test passed. otherwise, jest will print the diffs.
 
 ## Setup
 `jest.config.js` in the root directory is the default configuration file. it looks like this 
